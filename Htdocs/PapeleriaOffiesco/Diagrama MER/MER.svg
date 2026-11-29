@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg
+PUBLIC "-//W3C//DTD SVG 1.1//EN"
+       "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="93 28 732 424" width="639px" height="396px" xmlns="http://www.w3.org/2000/svg" version="1.1">
+   <line x1="627" y1="379" x2="617" y2="379" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="611" y1="73" x2="621" y2="73" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="617" y1="379" x2="611" y2="73" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="619.5" y1="379" x2="623.03553390593" y2="382.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="619.5" y1="379" x2="623.03553390593" y2="375.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="616" y1="73" x2="612.46446609407" y2="76.535533905933" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="616" y1="73" x2="612.46446609407" y2="69.464466094067" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="627" y1="399" x2="617" y2="399" style="stroke:#333;stroke-width:1;"/>
+   <line x1="467" y1="148" x2="457" y2="148" style="stroke:#333;stroke-width:1;"/>
+   <line x1="617" y1="399" x2="467" y2="148" style="stroke:#333;stroke-width:1;"/>
+   <line x1="619.5" y1="399" x2="623.03553390593" y2="402.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="619.5" y1="399" x2="623.03553390593" y2="395.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="462" y1="148" x2="465.53553390593" y2="151.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="462" y1="148" x2="465.53553390593" y2="144.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="367" y1="168" x2="357" y2="168" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="210" y1="78" x2="200" y2="78" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="357" y1="168" x2="210" y2="78" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="359.5" y1="168" x2="363.03553390593" y2="171.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="359.5" y1="168" x2="363.03553390593" y2="164.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="205" y1="78" x2="208.53553390593" y2="81.535533905933" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="205" y1="78" x2="208.53553390593" y2="74.464466094067" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="108" y1="259" x2="98" y2="259" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="100" y1="78" x2="110" y2="78" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="98" y1="259" x2="100" y2="78" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="100.5" y1="259" x2="104.03553390593" y2="262.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="100.5" y1="259" x2="104.03553390593" y2="255.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="105" y1="78" x2="101.46446609407" y2="81.535533905933" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="105" y1="78" x2="101.46446609407" y2="74.464466094067" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="198" y1="279" x2="208" y2="279" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="357" y1="148" x2="367" y2="148" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="208" y1="279" x2="357" y2="148" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="205.5" y1="279" x2="201.96446609407" y2="282.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="205.5" y1="279" x2="201.96446609407" y2="275.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="362" y1="148" x2="358.46446609407" y2="151.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="362" y1="148" x2="358.46446609407" y2="144.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="621" y1="93" x2="611" y2="93" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="210" y1="78" x2="200" y2="78" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="611" y1="93" x2="210" y2="78" style="stroke:#0b0;stroke-width:1;"/>
+   <line x1="613.5" y1="93" x2="617.03553390593" y2="96.535533905933" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="613.5" y1="93" x2="617.03553390593" y2="89.464466094067" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="205" y1="78" x2="208.53553390593" y2="81.535533905933" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="205" y1="78" x2="208.53553390593" y2="74.464466094067" style="stroke:#0b0;stroke-width:2;"/>
+   <line x1="621" y1="113" x2="611" y2="113" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="467" y1="148" x2="457" y2="148" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="611" y1="113" x2="467" y2="148" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="613.5" y1="113" x2="617.03553390593" y2="116.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="613.5" y1="113" x2="617.03553390593" y2="109.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="462" y1="148" x2="465.53553390593" y2="151.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="462" y1="148" x2="465.53553390593" y2="144.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <rect width="90" height="20" x="627" y="329" style="fill:#007;stroke:black;"/>
+   <text width="90" height="20" x="632" y="343" style="fill:#fff;" font-family="Arial" font-size="16px"> orden_venta</text>
+   <rect width="90" height="20" x="627" y="349" style="fill:#aea;stroke:black;"/>
+   <text width="90" height="20" x="632" y="363" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="90" height="20" x="627" y="369" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="632" y="383" style="fill:black;" font-family="Arial" font-size="16px">venta_id</text>
+   <rect width="90" height="20" x="627" y="389" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="632" y="403" style="fill:black;" font-family="Arial" font-size="16px">id_producto</text>
+   <rect width="90" height="20" x="367" y="118" style="fill:#007;stroke:black;"/>
+   <text width="90" height="20" x="372" y="132" style="fill:#fff;" font-family="Arial" font-size="16px"> productos</text>
+   <rect width="90" height="20" x="367" y="138" style="fill:#aea;stroke:black;"/>
+   <text width="90" height="20" x="372" y="152" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="90" height="20" x="367" y="158" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="372" y="172" style="fill:black;" font-family="Arial" font-size="16px">rol_nombre</text>
+   <rect width="90" height="20" x="108" y="209" style="fill:#007;stroke:black;"/>
+   <text width="90" height="20" x="113" y="223" style="fill:#fff;" font-family="Arial" font-size="16px"> reportes</text>
+   <rect width="90" height="20" x="108" y="229" style="fill:#aea;stroke:black;"/>
+   <text width="90" height="20" x="113" y="243" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="90" height="20" x="108" y="249" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="113" y="263" style="fill:black;" font-family="Arial" font-size="16px">rol_nombre</text>
+   <rect width="90" height="20" x="108" y="269" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="113" y="283" style="fill:black;" font-family="Arial" font-size="16px">producto_id</text>
+   <rect width="90" height="20" x="110" y="48" style="fill:#007;stroke:black;"/>
+   <text width="90" height="20" x="115" y="62" style="fill:#fff;" font-family="Arial" font-size="16px"> roles</text>
+   <rect width="90" height="20" x="110" y="68" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="115" y="82" style="fill:black;" font-family="Arial" font-size="16px">rol_nombre</text>
+   <rect width="90" height="20" x="621" y="43" style="fill:#007;stroke:black;"/>
+   <text width="90" height="20" x="626" y="57" style="fill:#fff;" font-family="Arial" font-size="16px"> ventas</text>
+   <rect width="90" height="20" x="621" y="63" style="fill:#aea;stroke:black;"/>
+   <text width="90" height="20" x="626" y="77" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="90" height="20" x="621" y="83" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="626" y="97" style="fill:black;" font-family="Arial" font-size="16px">rol_nombre</text>
+   <rect width="90" height="20" x="621" y="103" style="fill:none;stroke:black;"/>
+   <text width="90" height="20" x="626" y="117" style="fill:black;" font-family="Arial" font-size="16px">producto_id</text>
+</svg>
