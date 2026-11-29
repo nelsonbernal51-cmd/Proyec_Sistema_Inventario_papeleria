@@ -1,0 +1,176 @@
+* { margin: 0; 
+    padding: 0; box-sizing: border-box; 
+    font-family: 'Segoe UI', 
+    Tahoma, Geneva, Verdana, 
+    sans-serif; }
+
+body { display: flex; 
+    height: 100vh; 
+    background-color: #6eabe8; } /* Fondo más claro para que resalte */
+
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    background-color: #000000;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.sidebar h2 { font-size: 16px; margin-bottom: 30px; color: #ffffff; }
+.sidebar .menu-section { margin-bottom: 20px; }
+.sidebar .menu-section p { font-size: 12px; color: #cfcece; margin-bottom: 10px; }
+.menu-item {
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.2s;
+}
+.menu-item:hover, .menu-item.active { background-color: #333; color: white; }
+.logout { margin-top: auto; color: #dc2828; } /*BOTON DE SECION*/
+
+
+
+
+
+/* CONTENIDO PRINCIPAL */
+.main-content { flex: 1; padding: 30px; overflow-y: auto; }
+.main-content h1 { color: #1a1a1a; margin-bottom: 20px; }
+
+/* BUSCADOR (Lo alineamos a la derecha y con buen espacio) */
+.buscador-lateral {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 20px;
+}
+.input-busqueda {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px 35px 10px 15px;
+    font-size: 14px;
+    outline: none;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.input-busqueda:focus { border-color: #007bff; }
+.icono-lupa {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #666;
+    pointer-events: none;
+}
+
+/* CONTENEDOR DE LA TABLA (Le damos sombra y bordes) */
+.contenedor-tabla {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-top: 10px;
+}
+.contenedor-tabla h2 {
+    margin-bottom: 20px;
+    color: #1a1a1a;
+    font-size: 1.2rem;
+}
+
+/* TABLA DE INVENTARIO */
+.tabla-inventario {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+.tabla-inventario th {
+    background-color: #a8cbe7;
+    color: #333;
+    font-weight: 600;
+    padding: 15px 12px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid #ddd;
+    white-space: nowrap; /* Evita que los títulos se unan */
+}
+.tabla-inventario td {
+    padding: 15px 12px;
+    color: #444;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #eee;
+}
+.tabla-inventario tbody tr:hover { background-color: #f9fbfc; }
+
+/* ALERTAS */
+.alerta-exito, .alerta-error {
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-size: 14px;
+}
+/* BOTONES Y ACCIONES */
+.acciones-tabla { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
+.acciones-fila { display: flex; gap: 8px; }
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: 0.2s;
+}
+.btn-primario { background: #1a1a1a; color: #fff; }
+.btn-primario:hover { background: #333; }
+.btn-secundario { background: #007bff; color: #fff; }
+.btn-secundario:hover { background: #0056b3; }
+.btn-neutro { background: #e0e0e0; color: #333; }
+.btn-neutro:hover { background: #ccc; }
+
+.btn-mini {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+.btn-editar { background: #f0ad4e; }
+.btn-editar:hover { background: #d9942f; }
+.btn-eliminar { background: #d9534f; }
+.btn-eliminar:hover { background: #b52b27; }
+
+/* FORMULARIOS */
+.form-producto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 450px;
+}
+.form-producto label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    gap: 6px;
+}
+.form-producto input, .form-producto select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+.form-producto input:focus, .form-producto select:focus { border-color: #007bff; }
+.form-botones { display: flex; gap: 10px; margin-top: 10px; }

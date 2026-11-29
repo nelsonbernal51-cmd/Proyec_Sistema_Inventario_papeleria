@@ -1,0 +1,115 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body { display: flex; height: 100vh; background-color: #6eabe8; }
+
+/*  contenedor del menú lateral */
+.sidebar {
+    width: 250px;              /* Ancho fijo del menú lateral */
+    background-color: #1a1a1a; /* Fondo negro */
+    padding: 20px;             /* Espaciado interno */
+    display: flex;             /* Flexbox para organizar items */
+    flex-direction: column;    /* Dirección vertical */
+}
+
+
+
+
+
+/*  Título del rol del usuario */
+.sidebar h1 { font-size: 16px; margin-bottom: 30px; color: #ffffff; }
+.sidebar .menu-section { margin-bottom: 20px; 
+/* quita los puntos blancos y ajusta el espacio */
+.options-list {
+    list-style: none;       /* Quita los puntos de la lista */
+    padding-left: 15px;     /* Sangría para que se vea ordenado */
+    margin-top: 5px;
+    margin-bottom: 10px;    }
+/* Efecto el mouse por encima (Hover) */
+.options-list li a:hover {
+    background-color: #333; /* Fondo gris oscuro  */
+}}
+
+/*  Etiquetas de sección  */
+.sidebar .menu-section p { font-size: 12px; color: #cfcece; margin-bottom: 10px; }
+/*  Items del menú (enlaces) - estilo base */
+.menu-item {
+     padding: 10px;                    /* Espaciado interno */
+    margin-bottom: 5px;               /* Separación entre items */
+    border-radius: 8px;               /* Bordes redondeados */
+    cursor: pointer;                  /* Cursor tipo mano */
+    display: flex;                    /* Flex para icono - texto */
+    align-items: center;              /* Centrado vertical */
+    gap: 10px;                        /* Espacio entre icono y texto */
+    color: #ffffff;                     /* Texto gris claro */
+    text-decoration: none;            /* Sin subrayado */
+    transition: 0.2s;                 /* Animación suave */}
+
+/* estado activo de items del menú */
+.menu-item:hover, .menu-item.active { background-color: #565555; color: rgb(255, 255, 255); }
+
+/* Botón de cerrar sesión (empujado al fondo, rojo) */
+.logout { margin-top: auto; color: #ff4d4d; }
+
+
+
+
+
+/*  CONTENIDO PRINCIPAL - ocupa el resto del espacio */
+.main-content { flex: 1; padding: 30px; overflow-y: auto; }
+/* GRID DEL DASHBOARD - 3 columnas para las tabla */
+.dashboard-grid {
+    display: grid;                    /* Uso de CSS Grid */
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+    gap: 20px;                        /* Espacio entre tarjetas */
+    max-width: 1200px;                /* Ancho máximo del grid */
+}
+/*  tabla - contenedor cards  */
+.card {
+    background-color: rgb(255, 255, 255);          /* Fondo blanco */
+    border-radius: 20px;              /* Bordes muy redondeados */
+    padding: 20px;                    /* Espaciado interno */
+    display: flex;                    /* Flexbox interno */
+    flex-direction: column;           /* Dirección vertical */
+    justify-content: space-between;   /* Espacia contenido */
+}
+/* Título de las tabla */
+.card h3 { font-size: 14px; color: #000000; margin-bottom: 10px; display: flex; justify-content: space-between; }
+/*  Cifra grande dentro de la tabla */
+.card h2 { font-size: 28px; margin-bottom: 10px; }
+/*  Indicador de variación positivo, verde, negativa (rojo) */
+.card .variation { font-size: 12px; color: #00b300; font-weight: bold; }
+.card .variation.negative { color: #dc1010; }
+/*  tabla negra (Total de Ventas) */
+.card-black { background-color: #ffffff; color: rgb(0, 0, 0); }
+/* tabla azul clara (Reporte de productos) */
+.card-blue { background-color: #ffffff; }
+/*  Contenedor del gráfico circular */
+.chart-container { display: flex; flex-direction: column; align-items: center; }
+/* Gráfico circular (donut chart) */
+.circle-chart {
+    width: 100px; height: 100px;      /* Tamaño del círculo */
+    border-radius: 50%;               /* Hacerlo circular */
+    border: 15px solid #a1a5aa;       /* Borde base gris claro */
+    border-top: 15px solid #940e0e;   /* Borde superior negro (75%) */
+    border-right: 15px solid #1a1a1a; /* Borde derecho negro */
+    display: flex; align-items: center; justify-content: center; /* Centra el texto */
+}
+
+
+
+/* Leyenda del gráfico */
+.legend { display: flex; gap: 15px; font-size: 12px; color: #555; flex-wrap: wrap; }
+
+/*Cada item de la leyenda */
+.legend span { display: flex; align-items: center; gap: 5px; 
+color:#000000; }
+
+/*  Punto de color en la leyenda */
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; 
+color:#000000}
+
+/* Punto oscuro (Compras) */
+.dot.dark { background: #d7d2d2; }
+
+/* Punto gris (Bodega) */
+.dot.gray { background: #000000; }
